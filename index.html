@@ -1,26 +1,24 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ни дня без воды — занятие по моделированию</title>
-  <!-- Font Awesome Icons (free) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ни дня без воды — паспорт занятия</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
   <style>
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
-
     body {
       background: #f4f7fb;
-      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
       padding: 2rem 1rem;
       color: #1e293b;
       line-height: 1.5;
     }
-
     .container {
       max-width: 1200px;
       margin: 0 auto;
@@ -28,10 +26,8 @@
       border-radius: 2rem;
       box-shadow: 0 20px 60px rgba(0, 20, 40, 0.08);
       padding: 2.5rem 2rem;
-      transition: all 0.2s;
     }
-
-    /* шапка-визитка */
+    /* шапка */
     .header-card {
       background: linear-gradient(145deg, #0b2a4a 0%, #1b4a6b 100%);
       color: white;
@@ -43,14 +39,12 @@
       justify-content: space-between;
       align-items: center;
     }
-
     .header-card h1 {
       font-size: 2.2rem;
       font-weight: 700;
       letter-spacing: -0.02em;
       margin-bottom: 0.25rem;
     }
-
     .header-card .subhead {
       font-size: 1.1rem;
       opacity: 0.8;
@@ -59,7 +53,6 @@
       border-left: 3px solid #7fc8f0;
       padding-left: 1rem;
     }
-
     .header-meta {
       display: flex;
       flex-wrap: wrap;
@@ -70,40 +63,16 @@
       backdrop-filter: blur(4px);
       font-size: 0.95rem;
     }
-
     .header-meta span {
       display: flex;
       align-items: center;
       gap: 0.5rem;
     }
-
     .header-meta i {
       color: #7fc8f0;
       width: 1.2rem;
     }
-
-    .badge-subject {
-      background: #ffb347;
-      color: #1e293b;
-      font-weight: 600;
-      padding: 0.25rem 0.9rem;
-      border-radius: 30px;
-      font-size: 0.8rem;
-      letter-spacing: 0.3px;
-    }
-
-    .grid-2col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-      margin: 2rem 0 1.5rem;
-    }
-
     @media (max-width: 800px) {
-      .grid-2col {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
-      }
       .header-card {
         flex-direction: column;
         align-items: flex-start;
@@ -112,9 +81,30 @@
       .header-meta {
         width: 100%;
         justify-content: flex-start;
+        flex-wrap: wrap;
       }
     }
-
+    /* сетка */
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin: 2rem 0 1.5rem;
+    }
+    @media (max-width: 800px) {
+      .grid-2col {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+    }
+    .card-soft {
+      background: #f9fcff;
+      border-radius: 1.4rem;
+      padding: 1.5rem 1.8rem;
+      border: 1px solid #e9f0f8;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+      height: fit-content;
+    }
     .section-title {
       font-size: 1.3rem;
       font-weight: 600;
@@ -125,35 +115,21 @@
       border-bottom: 3px solid #e2edf7;
       padding-bottom: 0.5rem;
     }
-
     .section-title i {
       color: #1b4a6b;
       font-size: 1.4rem;
       width: 2rem;
     }
-
-    .card-soft {
-      background: #f9fcff;
-      border-radius: 1.4rem;
-      padding: 1.5rem 1.8rem;
-      border: 1px solid #e9f0f8;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
-      height: fit-content;
-    }
-
     .problem-box {
       background: #f1f6fe;
       border-left: 6px solid #1b6b8f;
       padding: 1.2rem 1.8rem;
       border-radius: 1.2rem;
-      font-style: normal;
       margin: 0.8rem 0 1.2rem;
     }
-
     .problem-box p {
       margin-bottom: 0.5rem;
     }
-
     .project-question {
       background: #e6f0fa;
       padding: 1rem 1.8rem;
@@ -164,7 +140,6 @@
       margin: 0.5rem 0 1rem;
       color: #0b2a4a;
     }
-
     .product-preview {
       background: #d9eaf5;
       padding: 1rem 1.8rem;
@@ -172,40 +147,34 @@
       margin-top: 0.5rem;
       border: 1px dashed #1b6b8f;
     }
-
     .task-list {
       list-style: none;
       padding: 0;
     }
-
     .task-list li {
       padding: 0.5rem 0 0.5rem 2rem;
       background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%231b6b8f" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>') left center no-repeat;
       background-size: 1.2rem;
       margin-bottom: 0.2rem;
     }
-
     .content-blocks {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 1.8rem;
       margin: 1.8rem 0;
     }
-
     @media (max-width: 700px) {
       .content-blocks {
         grid-template-columns: 1fr;
       }
     }
-
     .block-item {
       background: #ffffff;
       border-radius: 1.2rem;
       padding: 1.2rem 1.4rem;
       border: 1px solid #e0ebf5;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.02);
     }
-
     .block-item h4 {
       font-weight: 600;
       color: #0b2a4a;
@@ -215,11 +184,9 @@
       align-items: center;
       gap: 0.5rem;
     }
-
     .block-item h4 i {
       color: #2e7a9e;
     }
-
     .tech-spec {
       background: #f4faff;
       padding: 1rem;
@@ -227,54 +194,12 @@
       margin-top: 0.8rem;
       font-size: 0.95rem;
     }
-
-    .table-wrap {
-      overflow-x: auto;
-      margin: 1rem 0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-      background: white;
-      border-radius: 1rem;
-    }
-
-    th {
-      background: #e2edf7;
-      padding: 0.6rem 0.4rem;
-      font-weight: 600;
-      color: #0b2a4a;
-      text-align: left;
-      padding-left: 0.8rem;
-    }
-
-    td {
-      padding: 0.5rem 0.4rem 0.5rem 0.8rem;
-      border-bottom: 1px solid #eef5fc;
-    }
-
-    .worksheet {
-      background: #f9fbfd;
-      border-radius: 1.2rem;
-      padding: 1.2rem 1.8rem;
-      border: 2px solid #d4e2f0;
-      margin: 1.5rem 0;
-    }
-
-    .worksheet h3 {
-      color: #1b4a6b;
-      margin-bottom: 0.8rem;
-    }
-
     .source-grid {
       display: flex;
       flex-wrap: wrap;
       gap: 1rem;
       margin-top: 0.5rem;
     }
-
     .source-item {
       background: #edf4fc;
       padding: 0.3rem 1.2rem;
@@ -284,7 +209,60 @@
       align-items: center;
       gap: 0.4rem;
     }
-
+    .badge {
+      background: #1b4a6b;
+      color: white;
+      border-radius: 50px;
+      padding: 0.2rem 1rem;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .highlight {
+      background: #fce9c8;
+      padding: 0.1rem 0.4rem;
+      border-radius: 8px;
+    }
+    .scenario-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      background: white;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .scenario-table th {
+      background: #e2edf7;
+      padding: 0.8rem 0.6rem;
+      font-weight: 600;
+      color: #0b2a4a;
+      text-align: left;
+      padding-left: 1rem;
+    }
+    .scenario-table td {
+      padding: 0.8rem 0.6rem 0.8rem 1rem;
+      border-bottom: 1px solid #eef5fc;
+      vertical-align: top;
+    }
+    .scenario-table tr:last-child td {
+      border-bottom: none;
+    }
+    .link-doc {
+      display: inline-block;
+      background: #eaf3fc;
+      padding: 0.3rem 1.2rem;
+      border-radius: 2rem;
+      margin: 0.2rem 0.2rem 0.2rem 0;
+      font-size: 0.85rem;
+    }
+    .link-doc a {
+      color: #1b4a6b;
+      text-decoration: none;
+    }
+    .link-doc a:hover {
+      text-decoration: underline;
+    }
     .footer-note {
       margin-top: 2.5rem;
       padding-top: 1.8rem;
@@ -296,28 +274,6 @@
       color: #3d5f7a;
       font-size: 0.9rem;
     }
-
-    .badge {
-      background: #1b4a6b;
-      color: white;
-      border-radius: 50px;
-      padding: 0.2rem 1rem;
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .inline-icon {
-      margin-right: 0.4rem;
-      color: #2a6b8f;
-    }
-
-    .highlight {
-      background: #fce9c8;
-      padding: 0.1rem 0.4rem;
-      border-radius: 8px;
-    }
-
     @media print {
       body { background: white; padding: 0.5rem; }
       .container { box-shadow: none; }
@@ -327,7 +283,7 @@
 <body>
 <div class="container">
 
-  <!-- 1. ШАПКА ЗАНЯТИЯ (визитка) -->
+  <!-- ===== ШАПКА ===== -->
   <div class="header-card">
     <div>
       <h1>🥤 Моделирование пластиковых стаканчиков <br>«Ни дня без воды»</h1>
@@ -341,15 +297,16 @@
     </div>
   </div>
 
-  <!-- 2. ПРОБЛЕМА, ПРОЕКТНЫЙ ВОПРОС, ЦЕЛЬ, ЗАДАЧИ -->
+  <!-- ===== ПРОБЛЕМА, ПРОЕКТНЫЙ ВОПРОС, ЦЕЛЬ, ЗАДАЧИ ===== -->
   <div style="margin-bottom: 1.5rem;">
     <div class="grid-2col">
-      <!-- левая колонка: проблема + вопрос -->
       <div class="card-soft">
         <div class="section-title"><i class="fas fa-exclamation-triangle"></i> Проблемная ситуация</div>
         <div class="problem-box">
           <p><i class="fas fa-school" style="margin-right: 0.6rem; color:#1b6b8f;"></i> В фойе школы есть фонтанчик и раковины, но используется стеклянная посуда, которая часто бьётся и требует замены. При этом пластиковые стаканчики не отвечают требованиям прочности и экологичности.</p>
           <p><i class="fas fa-recycle" style="margin-right: 0.6rem; color:#1b6b8f;"></i> Все понимают, что стекло легко бьётся и имеет ограниченный срок службы, однако как и чем его заменить — не разрабатывается.</p>
+          <p><i class="fas fa-trash-alt" style="margin-right: 0.6rem; color:#1b6b8f;"></i> Разовые пластиковые стаканчики у кулера закупаются партиями и выбрасываются после одного использования, из-за чего школа накапливает пластиковый мусор, который не сортируется и не перерабатывается.</p>
+          <p><i class="fas fa-chalkboard-teacher" style="margin-right: 0.6rem; color:#1b6b8f;"></i> Учителя информатики и технологии видят в этой ситуации задачу на моделирование: нужно с помощью 3D-моделирования и подбора материала спроектировать многоразовый стаканчик, который выдержит ежедневное использование и мытьё.</p>
         </div>
 
         <div class="section-title" style="margin-top: 1.2rem;"><i class="fas fa-question-circle"></i> Проектный вопрос</div>
@@ -359,7 +316,6 @@
         <div class="product-preview"><strong>Ученики разрабатывают 3D-модель и прототип прочного экологичного стаканчика</strong>, способного заменить стеклянную тару.</div>
       </div>
 
-      <!-- правая колонка: задачи + продукт -->
       <div class="card-soft">
         <div class="section-title"><i class="fas fa-list-check"></i> Задачи (спринты)</div>
         <ul class="task-list">
@@ -372,16 +328,15 @@
         <div class="section-title" style="margin-top: 1.5rem;"><i class="fas fa-cube"></i> Предмет результата</div>
         <div style="background: #e3f0fa; padding: 1rem 1.4rem; border-radius: 1.2rem;">
           <p style="margin-bottom: 0.3rem;"><i class="fas fa-print" style="margin-right: 0.5rem; color:#1b4a6b;"></i> Команда учеников анализирует материал, моделирует и создаёт эксклюзивную модель стаканчика для питья воды.</p>
-          <p style="margin-bottom: 0;"><span class="badge" style="background: #0b2a4a;">прототип</span> Это продукт, созданный учениками пластиковый стаканчик «Ни дня без воды» по реальным данным, который можно показать и запустить в работу всей школы.</p>
+          <p style="margin-bottom: 0;"><span class="badge" style="background: #0b2a4a;">прототип</span> Это продукт 3D модель, созданный учениками пластиковый стаканчик «Ни дня без воды» по реальным данным в программе Компас-3D, который можно показать и запустить в работу всей школы.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- 4. СОДЕРЖАТЕЛЬНАЯ БАЗА (конструктор) -->
+  <!-- ===== СОДЕРЖАТЕЛЬНАЯ БАЗА ===== -->
   <div style="margin: 2rem 0 1rem;">
     <div class="section-title"><i class="fas fa-cubes"></i> Содержательная база занятия</div>
-
     <div class="content-blocks">
       <div class="block-item">
         <h4><i class="fas fa-microchip"></i> Ведущий предмет: ИНФОРМАТИКА</h4>
@@ -407,7 +362,7 @@
     </div>
   </div>
 
-  <!-- 4.2 + 4.3 Материалы для учителя и учеников -->
+  <!-- ===== МАТЕРИАЛЫ ДЛЯ УЧИТЕЛЯ И УЧЕНИКОВ ===== -->
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.8rem; margin: 1.2rem 0;">
     <div class="card-soft">
       <div class="section-title" style="border-bottom-color: #b7d3e8;"><i class="fas fa-chalkboard-teacher"></i> Материалы для учителя</div>
@@ -420,8 +375,8 @@
       <div class="tech-spec">
         <i class="fas fa-table"></i> <strong>Таблица прототипов (заполняется учителем):</strong><br>
         <span style="font-size: 0.85rem;">Автор · Тип пластика · Высота · Диаметр · Толщина · Прогноз/факт массы · Время печати · Дефекты · Отклонение</span>
-        <div style="background: white; padding: 0.3rem 0.6rem; border-radius: 0.6rem; margin-top: 0.3rem; font-family: monospace; font-size: 0.8rem; word-break: break-all;">
-          <a href="https://disk.yandex.ru/i/vDh6JCr_Fgfc_Q" target="_blank" style="color: #1b4a6b; text-decoration: none;">https://disk.yandex.ru/i/vDh6JCr_Fgfc_Q</a>
+        <div style="background: white; padding: 0.3rem 0.6rem; border-radius: 0.6rem; margin-top: 0.3rem; word-break: break-all;">
+          <i class="fas fa-link"></i> <a href="https://disk.yandex.ru/i/vDh6JCr_Fgfc_Q" target="_blank" style="color: #1b4a6b;">https://disk.yandex.ru/i/vDh6JCr_Fgfc_Q</a>
         </div>
       </div>
     </div>
@@ -433,21 +388,15 @@
         <li><i class="fas fa-pencil-alt" style="color:#1b6b8f;"></i> Блок 1. Анализ существующих решений (таблица: стекло, пластик, бумага)</li>
         <li><i class="fas fa-pencil-alt" style="color:#1b6b8f;"></i> Блок 2. Проектирование модели (параметры, эскиз)</li>
         <li><i class="fas fa-pencil-alt" style="color:#1b6b8f;"></i> Блок 3. Моделирование (последовательность, техпараметры)</li>
-        <li><i class="fas fa-pencil-alt" style="color:#1b6b8f;"></i> Блок 4. Визуализация прототипа + испытания</li>
-        <li><i class="fas fa-pencil-alt" style="color:#1b6b8f;"></i> Блок 5. Анализ, выводы, самооценка</li>
+        <li><i class="fas fa-pencil-alt" style="color:#1b6b8f;"></i> Блок 4. Анализ, выводы, самооценка</li>
       </ul>
-      <div style="background: #eaf3fc; padding: 0.3rem 1rem; border-radius: 2rem; display: inline-block; margin-top: 0.4rem;">
-        <i class="fas fa-link"></i> 
-        <a href="https://disk.yandex.ru/i/nB4mozl8l1DvAw" target="_blank" style="color: #1b4a6b; text-decoration: none;">https://disk.yandex.ru/i/nB4mozl8l1DvAw</a>
-      </div>
-      <div style="background: #eaf3fc; padding: 0.3rem 1rem; border-radius: 2rem; display: inline-block; margin-top: 0.4rem; margin-left: 0.5rem;">
-        <i class="fas fa-check-circle" style="color: #2e7a9e;"></i> 
-        <a href="https://disk.yandex.ru/i/3Oh1mQ4gJRYMZg" target="_blank" style="color: #1b4a6b; text-decoration: none;">Рабочий лист для проверки знаний</a>
+      <div style="margin-top: 0.6rem;">
+        <span class="link-doc"><i class="fas fa-link"></i> <a href="https://disk.yandex.ru/i/nB4mozl8l1DvAw" target="_blank">Рабочий лист (протокол)</a></span>
       </div>
     </div>
   </div>
 
-  <!-- 4.4 Источники и инструменты -->
+  <!-- ===== ИСТОЧНИКИ И ИНСТРУМЕНТЫ ===== -->
   <div class="card-soft" style="margin: 1rem 0;">
     <div class="section-title"><i class="fas fa-toolbox"></i> Источники и инструменты</div>
     <div class="source-grid">
@@ -459,16 +408,80 @@
     <div style="font-size: 0.85rem; margin-top: 0.6rem; color: #3d5f7a;"><i class="fas fa-info-circle"></i> ИИ используется для генерации идей и проверки, результат всегда верифицируется.</div>
   </div>
 
-  <!-- Футер с указанием локаций и формата -->
+  <!-- ===== СЦЕНАРИЙ ЗАНЯТИЯ ===== -->
+  <div style="margin: 2rem 0 1.5rem;">
+    <div class="section-title"><i class="fas fa-clock"></i> Сценарий занятия (5 этапов)</div>
+    <div style="overflow-x: auto;">
+      <table class="scenario-table">
+        <thead>
+          <tr>
+            <th style="width: 20%;">Этап (название, время)</th>
+            <th style="width: 50%;">Что делает команда учеников</th>
+            <th style="width: 30%;">Артефакт спринта</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Этап 1</strong><br>«Погружение в проблему и гипотеза»<br><span style="color:#1b6b8f;">10 мин</span></td>
+            <td>Знакомятся с проблемой битья стеклянной посуды у питьевых раковин, формулируют гипотезу о том, каким должен быть новый стаканчик, распределяют роли в команде (аналитик, инженер-конструктор, технолог-материаловед, 3D-инженер, спикер-координатор).</td>
+            <td>Лист распределения ролей и записанная гипотеза (Блок 1 рабочего листа)</td>
+          </tr>
+          <tr>
+            <td><strong>Этап 2</strong><br>«Анализ образцов и требований»<br><span style="color:#1b6b8f;">30 мин</span></td>
+            <td>Измеряют и сравнивают 3–4 образца стаканчиков (стеклянный, бумажный, одноразовый пластиковый) по вместимости, весу и прочности; заносят данные в таблицу рабочего листа и применяют сортировку по вместимости; формулируют требования к новому стаканчику.</td>
+            <td>Заполненная и отсортированная сравнительная таблица + список требований (Блок 1 рабочего листа)</td>
+          </tr>
+          <tr>
+            <td><strong>Этап 3</strong><br>«Эскиз и параметры модели»<br><span style="color:#1b6b8f;">15 мин</span></td>
+            <td>Строят эскиз будущего стаканчика от руки, размечают размерные параметры (высота, диаметр, толщина стенки), выбирают материал печати (PLA или PETG), опираясь на справку материаловеда.</td>
+            <td>Эскиз с проставленными размерами и обоснованным выбором материала (Блок 2 рабочего листа)</td>
+          </tr>
+          <tr>
+            <td><strong>Этап 4</strong><br>«3D-моделирование в КОМПАС-3D»<br><span style="color:#1b6b8f;">25 мин</span></td>
+            <td>Строят параметрическую 3D-модель стаканчика в КОМПАС-3D по своему эскизу, задавая размерные параметры и выстраивая дерево построения; фиксируют последовательность действий в рабочем листе.</td>
+            <td>Файл 3D-модели с заданными параметрами и описанный алгоритм построения (Блок 3 рабочего листа)</td>
+          </tr>
+          <tr>
+            <td><strong>Этап 5</strong><br>«Печать, тестирование и защита прототипа»<br><span style="color:#1b6b8f;">40 мин</span></td>
+            <td>Переходят в кабинет технологии, готовят модель к печати и запускают 3D-принтер; тестируют напечатанный прототип (наливают воду, проверяют падение с заданной высоты); заполняют итоговую часть рабочего листа и представляют продукт «заказчику» — администрации школы.</td>
+            <td>Напечатанный и протестированный прототип + заполненный итоговый блок рабочего листа + устная защита перед «заказчиком»</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ===== КИМы ===== -->
+  <div style="margin: 2rem 0 1.5rem;">
+    <div class="section-title"><i class="fas fa-check-double"></i> КИМы: проверка знания и умения</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
+      <div style="flex: 1 1 200px; background: #f9fcff; border-radius: 1.2rem; padding: 1.2rem 1.5rem; border: 1px solid #e9f0f8;">
+        <h4 style="display: flex; align-items: center; gap: 0.5rem; color: #0b2a4a;"><i class="fas fa-pencil-alt" style="color: #2e7a9e;"></i> Тест на предметное знание</h4>
+        <p style="font-size: 0.95rem; margin-bottom: 0.5rem;">Проверка теоретических основ моделирования и материалов.</p>
+        <span class="link-doc"><i class="fas fa-link"></i> <a href="https://disk.yandex.ru/i/qJWFFW3sq2adFQ" target="_blank">Перейти к тесту</a></span>
+      </div>
+      <div style="flex: 1 1 200px; background: #f9fcff; border-radius: 1.2rem; padding: 1.2rem 1.5rem; border: 1px solid #e9f0f8;">
+        <h4 style="display: flex; align-items: center; gap: 0.5rem; color: #0b2a4a;"><i class="fas fa-briefcase" style="color: #2e7a9e;"></i> Практический кейс</h4>
+        <p style="font-size: 0.95rem; margin-bottom: 0.5rem;">Ситуационная задача на применение знаний в новых условиях.</p>
+        <span class="link-doc"><i class="fas fa-link"></i> <a href="https://disk.yandex.ru/i/VTXq1jRh1JqnNA" target="_blank">Решить кейс</a></span>
+      </div>
+      <div style="flex: 1 1 200px; background: #f9fcff; border-radius: 1.2rem; padding: 1.2rem 1.5rem; border: 1px solid #e9f0f8;">
+        <h4 style="display: flex; align-items: center; gap: 0.5rem; color: #0b2a4a;"><i class="fas fa-clipboard-list" style="color: #2e7a9e;"></i> Критерии экспертизы проектов</h4>
+        <p style="font-size: 0.95rem; margin-bottom: 0.5rem;">Оценочный лист для итоговой защиты проекта.</p>
+        <span class="link-doc"><i class="fas fa-link"></i> <a href="https://disk.yandex.ru/i/qO3zU8Jq5EDzJA" target="_blank">Открыть критерии</a></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ФУТЕР ===== -->
   <div class="footer-note">
     <div><i class="fas fa-map-pin"></i> <strong>Где проходит:</strong> кабинет информатики (постановка, анализ, моделирование) · кабинет технологии (распечатка) · рекреация/столовая (апробация)</div>
     <div><i class="fas fa-clock"></i> Блок из 3 занятий по 40 минут</div>
     <div><span class="badge" style="background: #2e7a9e; color:white;">7 класс</span> <span style="margin-left: 0.6rem;">#экология #3Dмоделирование</span></div>
   </div>
 
-  <!-- небольшая подпись -->
   <div style="text-align: right; margin-top: 1.2rem; font-size: 0.8rem; color: #7899b3; border-top: 1px solid #e2edf7; padding-top: 1rem;">
-    <i class="fas fa-print"></i> Одностраничный сайт-визитка занятия «Ни дня без воды»
+    <i class="fas fa-print"></i> Одностраничный сайт-паспорт занятия «Ни дня без воды»
   </div>
 
 </div> <!-- /container -->
